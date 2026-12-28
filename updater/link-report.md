@@ -1,0 +1,84 @@
+# 链接检查报告
+
+生成日期：2026-12-28 · 共 76 条唯一链接 · ok 76
+
+说明：社交平台链接常对自动化请求返回 403/登录墙，`http-error 403` 不等于帖子已删除，需人工打开确认；`unreachable` 与 404/410 才优先处理。
+
+## ok（76）
+
+- https://x.com/0xGky/status/2134039753318379691 — 200（见 resources/README.md）
+- https://x.com/0xlangeai/status/2131228852789866935 — 200（见 resources/README.md）
+- https://x.com/0xluffy_eth/status/2130890260066488570 — 200（见 resources/README.md）
+- https://x.com/0xzouzou/status/2133451360842793243 — 200（见 resources/README.md）
+- https://x.com/2363yzzy/status/2132734904723017863 — 200（见 resources/README.md）
+- https://x.com/AI_DVD6/status/2104379795761205451 — 200（见 resources/README.md）
+- https://x.com/AI_DVD6/status/2125395473586335860 — 200（见 resources/README.md）
+- https://x.com/AnnatarXBT/status/2136413897091375250 — 200（见 resources/README.md）
+- https://x.com/Code_XS/status/2131931032853315866 — 200（见 resources/README.md）
+- https://x.com/Csccbt5/status/2134651467260928277 — 200（见 resources/README.md）
+- https://x.com/DLDX028/status/2132338703033159816 — 200（见 resources/README.md）
+- https://x.com/ElliotChen/status/2133091207253467478 — 200（见 resources/README.md）
+- https://x.com/GoSailGlobal/status/2041912933228409054 — 200（见 resources/README.md）
+- https://x.com/HadiATG666/status/2132846499314995699 — 200（见 resources/README.md）
+- https://x.com/Jackmudr/status/2133814532136964560 — 200（见 resources/README.md）
+- https://x.com/JasperDai999/status/2133039844813373600 — 200（见 resources/README.md）
+- https://x.com/Jonnyhlkw/status/2132717298603663554 — 200（见 resources/README.md）
+- https://x.com/Jonnyhlkw/status/2133064583007101003 — 200（见 resources/README.md）
+- https://x.com/Leviwoyun/status/2133879544444850676 — 200（见 resources/README.md）
+- https://x.com/Linwzot/status/2135295528607051921 — 200（见 resources/README.md）
+- https://x.com/Lovislexus/status/2135381091540140270 — 200（见 resources/README.md）
+- https://x.com/Potatoloogs/status/2060251421900235162 — 200（见 resources/README.md）
+- https://x.com/Princeniumj/status/2137005644376846846 — 200（见 resources/README.md）
+- https://x.com/QQTeng/status/2136627690367242398 — 200（见 resources/README.md）
+- https://x.com/Shin2Das/status/2136689516068888850 — 200（见 resources/README.md）
+- https://x.com/Tanghulu188/status/2135914355048714288 — 200（见 resources/README.md）
+- https://x.com/Xuyus28/status/2136711608290377733 — 200（见 resources/README.md）
+- https://x.com/Yj0029/status/2132400202199732649 — 200（见 resources/README.md）
+- https://x.com/ai_puer/status/2131751173715587201 — 200（见 resources/README.md）
+- https://x.com/berryxia/status/2103003053054181554 — 200（见 resources/README.md）
+- https://x.com/berryxia/status/2103006992537399763 — 200（见 resources/README.md）
+- https://x.com/birmeya/status/2132951490658459738 — 200（见 resources/README.md）
+- https://x.com/danikkk_wqs/status/2132907261383119286 — 200（见 resources/README.md）
+- https://x.com/facaishijia/status/2134775349858992457 — 200（见 resources/README.md）
+- https://x.com/gengdaJ/status/2133803220481061167 — 200（见 resources/README.md）
+- https://x.com/gengdaJ/status/2136683592394916113 — 200（见 resources/README.md）
+- https://x.com/ggboy16888/status/2133041929214439471 — 200（见 resources/README.md）
+- https://x.com/ggboy16888/status/2133676108553842986 — 200（见 resources/README.md）
+- https://x.com/gshota666/status/2133011731622547645 — 200（见 resources/README.md）
+- https://x.com/halfxai/status/2133782234746310941 — 200（见 resources/README.md）
+- https://x.com/hchuao/status/2133218340646658487 — 200（见 resources/README.md）
+- https://x.com/hchuao/status/2133762425300086913 — 200（见 resources/README.md）
+- https://x.com/hchuao/status/2137189799522091238 — 200（见 resources/README.md）
+- https://x.com/hgg1668/status/2133922983442006432 — 200（见 resources/README.md）
+- https://x.com/hodu382759/status/2127816047621492898 — 200（见 resources/README.md）
+- https://x.com/hodu382759/status/2137200980299264210 — 200（见 resources/README.md）
+- https://x.com/ianneo_ai/status/2133887009538355641 — 200（见 resources/README.md）
+- https://x.com/ianneo_ai/status/2135378289850196095 — 200（见 resources/README.md）
+- https://x.com/iskunzhenbai/status/2132995622857031837 — 200（见 resources/README.md）
+- https://x.com/jackluos3lpo/status/2135691408837329029 — 200（见 resources/README.md）
+- https://x.com/jackxiongtzos/status/2136802164060332387 — 200（见 resources/README.md）
+- https://x.com/jingchngch1/status/2136869365136118205 — 200（见 resources/README.md）
+- https://x.com/komako2026/status/2133846140739273049 — 200（见 resources/README.md）
+- https://x.com/leaf_sanren/status/2133943460256502172 — 200（见 resources/README.md）
+- https://x.com/leaf_sanren/status/2134257458432659726 — 200（见 resources/README.md）
+- https://x.com/leaf_sanren/status/2135354415339217379 — 200（见 resources/README.md）
+- https://x.com/lifumq/status/2136803772336861525 — 200（见 resources/README.md）
+- https://x.com/lishanglongmic/status/2136947359368233231 — 200（见 resources/README.md）
+- https://x.com/lwssfxhj/status/2128568703063031981 — 200（见 resources/README.md）
+- https://x.com/lwssfxhj/status/2132975741679652873 — 200（见 resources/README.md）
+- https://x.com/miles_mazy/status/2135375021371531305 — 200（见 resources/README.md）
+- https://x.com/mingzi206/status/2125853899815109119 — 200（见 resources/README.md）
+- https://x.com/pamelaaaaa1218/status/2136821930057470015 — 200（见 resources/README.md）
+- https://x.com/profpicsou/status/2136752178446712990 — 200（见 resources/README.md）
+- https://x.com/saprmarks/status/2135505059924656192 — 200（见 resources/README.md）
+- https://x.com/savvy_luvvvv/status/2136767728258310412 — 200（见 resources/README.md）
+- https://x.com/shao__meng/status/2117171145342644530 — 200（见 resources/README.md）
+- https://x.com/shimis_88/status/2128653222671978817 — 200（见 resources/README.md）
+- https://x.com/star666nb/status/2136870405097054318 — 200（见 resources/README.md）
+- https://x.com/tutuMochi/status/2136893566647693320 — 200（见 resources/README.md）
+- https://x.com/vista8/status/2084637837371351222 — 200（见 resources/README.md）
+- https://x.com/wuyi_ai/status/2131210359566631411 — 200（见 resources/README.md）
+- https://x.com/wuyi_ai/status/2132790582762414379 — 200（见 resources/README.md）
+- https://x.com/wuyi_ai/status/2137057890007663060 — 200（见 resources/README.md）
+- https://x.com/zhaxinX/status/2136739308266463399 — 200（见 resources/README.md）
+- https://x.com/zhizhuxia22/status/2091052705976607103 — 200（见 resources/README.md）
