@@ -95,7 +95,7 @@
 | 30篇爆帖喂AI规划 | PamelaAI @pamelaaaaa1218 | [原帖](https://x.com/pamelaaaaa1218/status/2136821930057470015) | 30篇爆帖喂AI规划 | 已开原帖·未测试 |
 | AI破甲提示词与Skill汇总 | jackluos @jackluos3lpo | [原帖](https://x.com/jackluos3lpo/status/2135691408837329029) | AI破甲提示词与Skill汇总 | 已开原帖·未测试 |
 
-## 语音、媒体与设计（10 条）
+## 语音、媒体与设计（11 条）
 
 | 名称 | 作者 | 链接 | 一句话 | 验证状态 |
 |---|---|---|---|---|
@@ -109,6 +109,7 @@
 | 竖屏口播剪辑skill | 李尚龙 @lishanglongmic | [原帖](https://x.com/lishanglongmic/status/2136947359368233231) | 竖屏口播剪辑skill | 已开原帖·未测试 |
 | 13个界面审美Skill | Ian @ianneo_ai | [原帖](https://x.com/ianneo_ai/status/2135378289850196095) | 13个界面审美Skill | 已开原帖·未测试 |
 | 6个中文写作Skill | 走走 @0xzouzou | [原帖](https://x.com/0xzouzou/status/2133451360842793243) | 6个中文写作Skill | 已开原帖·未测试 |
+| Remotion（外部工具，非 skill） | remotion-dev | [仓库](https://github.com/remotion-dev/remotion) | 用 React 程序化做视频；商用有授权限制（公司商用须买授权），不打包进技能包 | 2026-12-29 登记·未测试 |
 
 ## 成本、安全与评估（6 条）
 
