@@ -1,11 +1,12 @@
 # 链接检查报告
 
-生成日期：2026-12-28 · 共 76 条唯一链接 · ok 76
+生成日期：2026-12-29 · 共 77 条唯一链接 · ok 77
 
 说明：社交平台链接常对自动化请求返回 403/登录墙，`http-error 403` 不等于帖子已删除，需人工打开确认；`unreachable` 与 404/410 才优先处理。
 
-## ok（76）
+## ok（77）
 
+- https://github.com/remotion-dev/remotion — 200（见 resources/README.md）
 - https://x.com/0xGky/status/2134039753318379691 — 200（见 resources/README.md）
 - https://x.com/0xlangeai/status/2131228852789866935 — 200（见 resources/README.md）
 - https://x.com/0xluffy_eth/status/2130890260066488570 — 200（见 resources/README.md）
